@@ -1,0 +1,7 @@
+// CMuse hello world
+int main() {
+    println("Hello, CMuse!");
+    str who = "Li";
+    println("Hello, " + who + "!");
+    return 0;
+}

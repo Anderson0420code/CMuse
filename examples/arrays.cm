@@ -1,0 +1,26 @@
+// Arrays, strings, sorting
+void bubble(int[] a) {
+    int n = len(a);
+    for (int i = 0; i < n; i++) {
+        for (int j = 0; j + 1 < n - i; j++) {
+            if (a[j] > a[j + 1]) {
+                int tmp = a[j];
+                a[j] = a[j + 1];
+                a[j + 1] = tmp;
+            }
+        }
+    }
+}
+
+int main() {
+    int[] nums = [42, 7, 13, 99, 3, 28];
+    bubble(nums);
+    println(nums);
+    int total = 0;
+    for (int i = 0; i < len(nums); i++) {
+        total += nums[i];
+    }
+    println("sum = " + str(total));
+    println("avg = " + str(float(total) / len(nums)));
+    return 0;
+}
